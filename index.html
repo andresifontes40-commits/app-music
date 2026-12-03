@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADO media player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Reproductor</h1>
+
+    <!-- Barra de búsqueda -->
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Buscar canción o artista..."
+      autocomplete="off"
+    />
+
+    <!-- Lista de canciones -->
+    <ul id="songList" class="song-list"></ul>
+
+    <!-- Controles de reproducción -->
+    <section class="player">
+      <p id="nowPlaying">Ninguna canción seleccionada</p>
+      <div class="controls">
+        <button id="prevBtn" type="button">Anterior</button>
+        <button id="playPauseBtn" type="button">Reproducir</button>
+        <button id="nextBtn" type="button">Siguiente</button>
+      </div>
+      <audio id="audioPlayer" controls></audio>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
