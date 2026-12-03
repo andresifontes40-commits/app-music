@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #111317;
+  color: #f3f4f6;
+  padding: 20px;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 14px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #2b303a;
+  background-color: #1a1e26;
+  color: #ffffff;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+#searchInput:focus {
+  outline: 2px solid #3b82f6;
+  border-color: transparent;
+}
+
+.song-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.song-item {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background-color: #1a1e26;
+  border: 1px solid #262b34;
+  cursor: pointer;
+}
+
+.song-item.active {
+  border-color: #3b82f6;
+  background-color: #1e293b;
+}
+
+.song-title {
+  font-weight: 600;
+  display: block;
+}
+
+.song-artist {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.player {
+  background-color: #1a1e26;
+  border: 1px solid #262b34;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+#nowPlaying {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  color: #e5e7eb;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+audio {
+  width: 100%;
+}
